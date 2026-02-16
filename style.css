@@ -1,0 +1,534 @@
+/* 1. VARIABLES Y BASE */
+:root {
+    --beige-bar: #f5f2ed;
+    --accent: #b08d57;
+    --dark: #1a1a1a;
+    --white: #ffffff;
+    --whatsapp: #25d366;
+}
+
+* { 
+    box-sizing: border-box; 
+    scroll-behavior: smooth; 
+}
+
+body { 
+    font-family: 'Montserrat', sans-serif; 
+    margin: 0; 
+    background: var(--white); 
+    color: var(--dark); 
+    line-height: 1.6;
+}
+
+/* 2. NAVEGACIÓN Y LOGO */
+nav {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    padding: 15px 5%; 
+    background-color: var(--beige-bar);
+    border-bottom: 1px solid #e0dcd5; 
+    position: fixed; 
+    width: 100%; 
+    top: 0; 
+    z-index: 1000;
+}
+
+.logo-container { 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+    cursor: pointer; 
+}
+
+.logo-animated {
+    background: var(--dark); 
+    color: var(--white); 
+    width: 40px; 
+    height: 40px;
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    font-family: 'Playfair Display', serif; 
+    font-weight: bold; 
+    border-radius: 4px;
+    transition: transform 0.3s ease;
+}
+
+.logo-animated span { color: var(--accent); }
+
+.logo-container:hover .logo-animated { 
+    transform: translateY(-5px); 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2); 
+}
+
+.brand-name { 
+    font-family: 'Playfair Display', serif; 
+    font-weight: bold; 
+    font-size: 1.1rem; 
+}
+
+.brand-name span { 
+    display: block; 
+    font-family: 'Montserrat'; 
+    font-size: 0.6rem; 
+    letter-spacing: 3px; 
+    color: var(--accent); 
+}
+
+/* 3. HERO SECTION */
+.hero {
+    height: 70vh; 
+    margin-top: 70px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=2070') center/cover;
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    text-align: center; 
+    color: white;
+}
+
+.hero-content h1 { 
+    font-family: 'Playfair Display', serif; 
+    font-size: 3.5rem; 
+    margin: 10px 0; 
+}
+
+.eyebrow { 
+    text-transform: uppercase; 
+    letter-spacing: 5px; 
+    color: var(--beige-bar); 
+    font-weight: 600; 
+}
+
+.btn-scroll { 
+    color: white; 
+    text-decoration: none; 
+    border: 1px solid white; 
+    padding: 12px 30px; 
+    margin-top: 20px; 
+    display: inline-block; 
+    transition: 0.3s; 
+}
+
+.btn-scroll:hover { 
+    background: white; 
+    color: black; 
+}
+
+/* 4. CATÁLOGO (GRID) */
+.container { padding: 40px 5%; }
+
+.main-title { 
+    text-align: center; 
+    margin-bottom: 40px; 
+}
+
+.catalog-grid { 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); /* 4 Columnas fijas en PC */
+    gap: 30px; 
+}
+
+.product-card { 
+    cursor: pointer; 
+    text-align: center; 
+    transition: 0.3s;
+}
+
+.img-box { 
+    height: 400px; 
+    overflow: hidden; 
+    background: #f9f9f9; 
+    margin-bottom: 15px; 
+}
+
+.img-box img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    transition: 0.5s; 
+}
+
+.product-card:hover img { transform: scale(1.03); }
+
+/* 1. VARIABLES Y BASE */
+:root {
+    --beige-bar: #f5f2ed;
+    --accent: #b08d57;
+    --dark: #1a1a1a;
+    --white: #ffffff;
+    --whatsapp: #25d366;
+}
+
+* { 
+    box-sizing: border-box; 
+    scroll-behavior: smooth; 
+}
+
+body { 
+    font-family: 'Montserrat', sans-serif; 
+    margin: 0; 
+    background: var(--white); 
+    color: var(--dark); 
+    line-height: 1.6;
+}
+
+/* 2. NAVEGACIÓN Y LOGO */
+nav {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    padding: 15px 5%; 
+    background-color: var(--beige-bar);
+    border-bottom: 1px solid #e0dcd5; 
+    position: fixed; 
+    width: 100%; 
+    top: 0; 
+    z-index: 1000;
+}
+
+.logo-container { 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+    cursor: pointer; 
+}
+
+.logo-animated {
+    background: var(--dark); 
+    color: var(--white); 
+    width: 40px; 
+    height: 40px;
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    font-family: 'Playfair Display', serif; 
+    font-weight: bold; 
+    border-radius: 4px;
+    transition: transform 0.3s ease;
+}
+
+.logo-animated span { color: var(--accent); }
+
+.logo-container:hover .logo-animated { 
+    transform: translateY(-5px); 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2); 
+}
+
+.brand-name { 
+    font-family: 'Playfair Display', serif; 
+    font-weight: bold; 
+    font-size: 1.1rem; 
+}
+
+.brand-name span { 
+    display: block; 
+    font-family: 'Montserrat'; 
+    font-size: 0.6rem; 
+    letter-spacing: 3px; 
+    color: var(--accent); 
+}
+
+/* 3. HERO SECTION */
+.hero {
+    height: 70vh; 
+    margin-top: 70px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=2070') center/cover;
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    text-align: center; 
+    color: white;
+}
+
+.hero-content h1 { 
+    font-family: 'Playfair Display', serif; 
+    font-size: 3.5rem; 
+    margin: 10px 0; 
+}
+
+.eyebrow { 
+    text-transform: uppercase; 
+    letter-spacing: 5px; 
+    color: var(--beige-bar); 
+    font-weight: 600; 
+}
+
+.btn-scroll { 
+    color: white; 
+    text-decoration: none; 
+    border: 1px solid white; 
+    padding: 12px 30px; 
+    margin-top: 20px; 
+    display: inline-block; 
+    transition: 0.3s; 
+}
+
+.btn-scroll:hover { 
+    background: white; 
+    color: black; 
+}
+
+/* 4. CATÁLOGO (GRID) */
+.container { padding: 40px 5%; }
+
+.main-title { 
+    text-align: center; 
+    margin-bottom: 40px; 
+}
+
+.catalog-grid { 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 30px; 
+}
+
+.product-card { 
+    cursor: pointer; 
+    text-align: center; 
+    transition: 0.3s;
+}
+
+.img-box { 
+    height: 400px; 
+    overflow: hidden; 
+    background: #f9f9f9; 
+    margin-bottom: 15px; 
+}
+
+.img-box img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    transition: 0.5s; 
+}
+
+.product-card:hover img { transform: scale(1.03); }
+
+/* 5. MODAL DETALLES - CORREGIDO PARA SCROLL */
+.modal-overlay {
+    display: none; 
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%;
+    background: rgba(0,0,0,0.85); 
+    backdrop-filter: blur(8px); 
+    z-index: 2000;
+    /* ESTO PERMITE EL SCROLL VERTICAL */
+    overflow-y: auto; 
+    -webkit-overflow-scrolling: touch;
+}
+
+.modal-content {
+    background: white; 
+    width: 90%; 
+    max-width: 1000px; 
+    /* Cambiado para que el scroll respire */
+    margin: 40px auto; 
+    position: relative; 
+    border-radius: 8px; 
+    /* Quitamos el overflow hidden para evitar cortes en móvil */
+    overflow: visible; 
+}
+
+.modal-body { 
+    display: flex; 
+    flex-wrap: wrap; 
+}
+
+.modal-img-side { 
+    flex: 1.2; 
+    min-width: 300px; 
+    height: 600px; 
+}
+
+.modal-img-side img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+}
+
+.modal-text-side { 
+    flex: 1; 
+    padding: 50px; 
+    min-width: 300px; 
+    background: white; /* Asegura fondo sólido */
+}
+
+.m-brand-tag { 
+    color: var(--accent); 
+    text-transform: uppercase; 
+    font-size: 0.7rem; 
+    letter-spacing: 2px; 
+    font-weight: 600; 
+}
+
+#m-title { 
+    font-family: 'Playfair Display', serif; 
+    font-size: 2.5rem; 
+    margin: 10px 0; 
+}
+
+#m-price { 
+    font-size: 1.5rem; 
+    color: #666; 
+    font-weight: 300; 
+    margin-bottom: 30px; 
+}
+
+/* 6. SPECS GRID DENTRO DE MODAL */
+.specs-grid { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px; 
+    border-top: 1px solid #eee; 
+    padding-top: 25px; 
+    margin-bottom: 35px; 
+}
+
+.spec-item i { color: var(--accent); margin-right: 8px; }
+
+.spec-item strong { 
+    display: block; 
+    font-size: 0.75rem; 
+    text-transform: uppercase; 
+    color: #aaa; 
+    margin-bottom: 5px; 
+}
+
+.spec-item p { 
+    margin: 0; 
+    font-size: 0.95rem; 
+    font-weight: 600; 
+}
+
+/* 7. BOTONES Y CONTROLES FLOTANTES */
+.wa-send-btn {
+    background: var(--dark); 
+    color: white; 
+    border: none; 
+    padding: 18px; 
+    width: 100%;
+    cursor: pointer; 
+    font-weight: bold; 
+    border-radius: 4px; 
+    transition: 0.3s;
+}
+
+.wa-send-btn:hover { background: var(--whatsapp); }
+
+.close-btn { 
+    position: absolute; 
+    right: 20px; 
+    top: 15px; 
+    font-size: 2.5rem; /* Más grande para móvil */
+    cursor: pointer; 
+    color: #333; 
+    z-index: 2010; 
+}
+
+.floating-controls {
+    position: fixed; 
+    bottom: 20px; 
+    right: 20px;
+    display: flex; 
+    flex-direction: column; 
+    align-items: center;
+    gap: 12px; 
+    z-index: 1500; /* Bajado un poco para no tapar el modal abierto */
+}
+
+.lang-circle {
+    width: 42px; 
+    height: 42px; 
+    border-radius: 50%;
+    border: 2px solid var(--dark); 
+    background: white;
+    color: var(--dark); 
+    font-size: 0.75rem; 
+    font-weight: 700;
+    cursor: pointer; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    transition: 0.3s; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.lang-circle.active { 
+    background: var(--dark); 
+    color: white; 
+}
+
+.wa-float-circle {
+    width: 60px; 
+    height: 60px;
+    background-color: var(--whatsapp); 
+    color: white;
+    border-radius: 50%; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    font-size: 30px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    text-decoration: none;
+    transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.wa-float-circle:hover { transform: scale(1.1) rotate(10deg); }
+
+/* 8. RESPONSIVE - MEJORADO */
+@media (max-width: 1024px) {
+    .catalog-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 800px) {
+    .modal-body { flex-direction: column; }
+    /* Ajuste de imagen para que el texto aparezca más rápido */
+    .modal-img-side { height: 400px; width: 100%; } 
+    .modal-text-side { padding: 30px 20px; width: 100%; }
+    .specs-grid { grid-template-columns: 1fr; }
+    .modal-content { margin: 20px auto; width: 95%; }
+}
+
+@media (max-width: 600px) {
+    /* 1. GRID: 2 camisas por fila, bien alineadas */
+    .catalog-grid { 
+        display: grid !important; 
+        grid-template-columns: repeat(2, 1fr) !important; 
+        gap: 12px; /* Espacio entre camisas */
+        padding: 10px;
+    }
+
+    /* 2. IMAGEN: Altura "decente" para que no se vea gigante */
+    .img-box { 
+        height: 200px !important; /* Altura ajustada para móvil */
+        margin-bottom: 10px;
+        border-radius: 6px; /* Bordes suaves */
+    }
+
+    /* 3. TEXTO: Ajustamos tamaños para que quepan en las columnas */
+    .product-card h3 {
+        font-size: 0.85rem; /* Título más pequeño */
+        padding: 0 5px;
+    }
+
+    .product-card .price {
+        font-size: 0.9rem;
+        font-weight: bold;
+    }
+
+    /* 4. HERO: Bajamos un poco el tamaño para que no ocupe tanto */
+    .hero {
+        height: 40vh;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+}

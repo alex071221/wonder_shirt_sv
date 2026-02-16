@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wonder Shirt Catalog | Colección Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=1.5">
+</head>
+<body>
+
+    <nav>
+        <div class="logo-container">
+            <div class="logo-animated" style="background: transparent;">
+                <img src="img/58ae3df5-03c3-47ad-8d56-38716e07ef79.jpg" alt="Logo" style="width: 150%; height: 150%; object-fit: contain;">
+            </div>
+            <div class="brand-name">WONDER SHIRT<span>CATALOG</span></div>
+        </div>
+
+        <div class="nav-tools">
+            <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" placeholder="Buscar estilo..." onkeyup="filterProducts()">
+            </div>
+        </div>
+    </nav>
+
+    <div class="floating-controls">
+        <div class="lang-switch-vertical">
+            <button onclick="changeLang('es')" id="btn-es" class="lang-circle active">ES</button>
+            <button onclick="changeLang('en')" id="btn-en" class="lang-circle">EN</button>
+        </div>
+        
+        <a href="#" onclick="contactWA()" class="wa-float-circle" title="Contactar por WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <header class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/Gemini_Generated_Image_v2jt7wv2jt7wv2jt.png');">
+        <div class="hero-content">
+            <span class="eyebrow" id="txt-eyebrow">La Camisa Que Buscas</span>
+            <h1 id="txt-hero-title">A Tu Comodidad</h1>
+            <p id="txt-hero-desc">Descubre El Estilo Inolvidable Para Ti En Wonder Print</p>
+            <a href="#catalog" class="btn-scroll" id="txt-btn-hero">Ver Colección <i class="fa-solid fa-chevron-down"></i></a>
+        </div>
+    </header>
+
+    <main class="container" id="catalog">
+        <header class="main-title">
+            <h2 id="txt-catalog-title">Colección Exclusiva</h2>
+        </header>
+        
+        <div class="catalog-grid" id="productGrid">
+            
+            <div class="product-card" onclick="openModal('TOM Y JERRY CAMISA', '$12.00', '100% ALGODON', 'M , S , L , XL , XXL', 'CUELLO REDONDO', 'LAVAR A MANO', ['img/4bbb8f01-6559-4092-b8d7-c0c8bb296ce6.jpg'])">
+                <div class="img-box">
+                    <img src="img/4bbb8f01-6559-4092-b8d7-c0c8bb296ce6.jpg" alt="Shirt">
+                </div>
+                <div class="info">
+                    <h3>TOM Y JERRY CAMISA</h3>
+                    <p class="price">$12.00</p>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="openModal('CAMISA PANTERA ROSA', '$11.50', '100% ALGODÓN ', 'OVERSIZE (TALLA A SU GUSTO)', 'CUELLO REDONDO', 'NO METER A LAVADORA', ['img/a9bd1ca2-3062-40e6-81d5-ff47a3a8232a.jpg'])">
+                <div class="img-box">
+                    <img src="img/a9bd1ca2-3062-40e6-81d5-ff47a3a8232a.jpg" alt="Shirt">
+                </div>
+                <div class="info">
+                    <h3>CAMISA PANTERA ROSA</h3>
+                    <p class="price">$11.50</p>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="openModal('CAMISA NEGRA Y BLANCA   PINK PANTER', '$10.00', 'TELA COMODA', 'M , L , XL, XXL', 'CUELLO REDONDO', 'LAVAR A MANO', ['img/BLACK SHIRT PANTERA.jpg' , 'img/WHITE SHIRT PANTERA.jpg'])">
+                <div class="img-box">
+                    <img src="img/BLACK SHIRT PANTERA.jpg" alt="Shirt">
+                </div>
+                <div class="info">
+                    <h3>CAMISA NEGRA Y BLANCA PINK PANTER</h3>
+                    <p class="price">$18.00</p>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="openModal('CAMISA ONE PIECE ROJA Y NEGRA', '$13.00', '100% ALGODON', 'S , M , L , XL , XXL', 'CUELLO REDONDO', 'NO METER A LAVADORA', ['img/ONE PIECE RED.jpg' , 'img/ONE PIECE BLACK.jpg'])">
+                <div class="img-box">
+                    <img src="img/ONE PIECE RED.jpg" alt="Shirt">
+                </div>
+                <div class="info">
+                    <h3>CAMISA ONE PIECE ROJA Y NEGRA</h3>
+                    <p class="price">$13.00</p>
+                </div>
+            </div>
+
+             <div class="product-card" onclick="openModal('CAMISA NEGRA LETARS AMARILLA Y BLANCA', '$9.00', '100% ALGODON', 'S , M , L , XL , XXL', 'CUELLO REDONDO', 'NO METER A LAVADORA', ['img/DARK.jpg' , 'img/DARK AMARILLA.jpg'])">
+                <div class="img-box">
+                    <img src="img/DARK.jpg" alt="Shirt">
+                </div>
+                <div class="info">
+                    <h3>CAMISA NEGRA LETARS AMARILLA Y BLANCA</h3>
+                    <p class="price">$9.00</p>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="openModal('CAMISA DE BATMAN', '$7.00', '100% ALGODON', 'S , M , L , XL , XXL', 'CUELLO REDONDO', 'LAVAR A MANO', ['img/BATMAN.jpg'])">
+                <div class="img-box">
+                    <img src="img/BATMAN.jpg" alt="Shirt">
+                </div>
+                <div class="info">
+                    <h3>CAMISA DE BATMAN</h3>
+                    <p class="price">$7.00</p>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="openModal('CAMISA DE MICKEY MAUSE', '$9.50', '100% ALGODON', 'S , M , L , XL , XXL', 'CUELLO REDONDO', 'SE PUEDE METER A LAVADORA', ['img/MICKEY.jpg'])">
+                <div class="img-box">
+                    <img src="img/MICKEY.jpg" alt="Shirt">
+                </div>
+                <div class="info">
+                    <h3>CAMISA DE MICKEY MAUSE</h3>
+                    <p class="price">$9.50  </p>
+                </div>
+            </div>
+
+        </div> </main>
+
+    <div id="productModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img-side" style="position: relative;">
+                    <button class="nav-arrow prev" onclick="changeModalImg(-1)" style="position: absolute; left: 10px; top: 50%; z-index: 10; background: rgba(0,0,0,0.5); border: none; color: white; border-radius: 50%; width: 40px; height: 40px; cursor: pointer;"><i class="fa-solid fa-chevron-left"></i></button>
+                    
+                    <img id="m-img" src="" alt="">
+                    
+                    <button class="nav-arrow next" onclick="changeModalImg(1)" style="position: absolute; right: 10px; top: 50%; z-index: 10; background: rgba(0,0,0,0.5); border: none; color: white; border-radius: 50%; width: 40px; height: 40px; cursor: pointer;"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+                <div class="modal-text-side">
+                    <span class="m-brand-tag">Wonder Shirt Catalog</span>
+                    <h2 id="m-title"></h2>
+                    
+                    <div id="color-options" style="display: flex; gap: 10px; margin: 10px 0;"></div>
+                    
+                    <h4 id="m-price"></h4>
+                    
+                    <div class="specs-grid">
+                        <div class="spec-item">
+                            <strong id="lbl-fabric"><i class="fa-solid fa-scroll"></i> TELA</strong>
+                            <p id="m-fabric"></p>
+                        </div>
+                        <div class="spec-item">
+                            <strong id="lbl-fit"><i class="fa-solid fa-shirt"></i> TALLA</strong>
+                            <p id="m-fit"></p>
+                        </div>
+                        <div class="spec-item">
+                            <strong id="lbl-collar"><i class="fa-solid fa-tie"></i> CUELLO</strong>
+                            <p id="m-collar"></p>
+                        </div>
+                        <div class="spec-item">
+                            <strong id="lbl-care"><i class="fa-solid fa-soap"></i> CUIDADO</strong>
+                            <p id="m-care"></p>
+                        </div>
+                    </div>
+
+                    <button class="wa-send-btn" onclick="contactWA()" id="txt-btn-wa">
+                        <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js?v=1.5"></script>
+</body>
+</html>
